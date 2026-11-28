@@ -1,3 +1,9 @@
+# Q-BRIDGE Replication Package
+
+This repository contains the replication package for our paper
+**[Backend-Aware Graph Learning for Denoising Outcome Distributions in Quantum Program Testing](https://arxiv.org/abs/2607.23211)**,
+accepted at the **2026 IEEE International Conference on Quantum Computing and Engineering ([QCE 2026 / IEEE Quantum Week](https://qce.quantum.ieee.org/2026/))**.
+
 ## Preparation
 - conda env create -f environment.yml
 - conda activate qbridge
